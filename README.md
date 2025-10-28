@@ -57,6 +57,7 @@ Complete optimization playbook (PRIVATE repository):
 Contact:
 - **Email:** oleg.artemov@gmail.com
 - **GitHub:** [@Brandowner](https://github.com/Brandowner)
+- **LinkedIn:** [linkedin.com/in/olegartemov](https://www.linkedin.com/in/olegartemov)
 
 ---
 
